@@ -1,0 +1,21 @@
+section {
+  background-color: #f4f4f9;
+  color: #333;
+  font-family: "Arial", sans-serif;
+}
+
+h1 {
+  color: #0066cc;
+}
+
+footer {
+  font-size: 12px;
+  text-align: right;
+}
+/* @theme custom */
+
+section {
+  background-image: url("../images/background.jpg");
+  background-size: cover;
+  background-position: center;
+}

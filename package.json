@@ -1,0 +1,19 @@
+{
+  "name": "marp-product-docs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "marp slides.md -o dist/slides.html --theme-set themes/custom.css",
+    "pdf": "marp slides.md --pdf -o dist/slides.pdf --theme-set themes/custom.css --allow-local-files --browser chrom --browser-path \"/usr/bin/chromium-browser\"",
+    "pptx": "marp slides.md --pptx -o dist/slides.pptx --theme-set themes/custom.css --allow-local-files --browser chrome --browser-path \"/usr/bin/chromium-browser\"",
+    "start": "marp -s ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@marp-team/marp-cli": "^4.2.3"
+  }
+}
